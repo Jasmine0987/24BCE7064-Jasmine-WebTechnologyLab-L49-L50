@@ -12,7 +12,7 @@ This repository contains HTML exercises for Web Technology Lab L49-L50.
 From the repository root, start a local server:
 
 ```bash
-python3 -m http.server 8080 --directory "lab-1 [4-12-2026]"
+python3 -m http.server 8080"
 ```
 
 Open either page:
