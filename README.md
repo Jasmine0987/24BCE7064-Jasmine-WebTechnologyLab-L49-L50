@@ -4,8 +4,8 @@ This repository contains HTML exercises for Web Technology Lab L49-L50.
 
 ## Files
 
-- `lab-1 [4-12-2026]/index.html` — A basic personal webpage with a heading, introduction, image, subject and hobby lists, and a Google link.
-- `lab-1 [4-12-2026]/form.html` — A student information form with name, email, age, gender, favourite subject, Submit, and Reset controls.
+- `lab-1 [4-12-2026]/index.html`: A basic personal webpage with a heading, introduction, image, subject and hobby lists, and a Google link.
+- `lab-1 [4-12-2026]/form.html`: A student information form with name, email, age, gender, favourite subject, Submit, and Reset controls.
 
 ## Run in a browser
 
