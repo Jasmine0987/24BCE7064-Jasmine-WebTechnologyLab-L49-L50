@@ -17,8 +17,7 @@ From the repository root, start a local server:
 python3 -m http.server 8080"
 ```
 
-Open the pages at the port 8080
-Also the user can use live server in the codespace to open the port
+Open the pages at the port 8080. Also the user can use live server in the codespace to open the port
 
 Keep the terminal running while viewing the pages; press `Ctrl+C` to stop the server. In GitHub Codespaces, open port `8080` in the **Ports** tab and use its forwarded URL instead of `localhost`.
 
