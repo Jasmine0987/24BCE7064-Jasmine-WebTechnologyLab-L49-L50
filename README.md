@@ -22,21 +22,12 @@ Open either page:
 
 Keep the terminal running while viewing the pages; press `Ctrl+C` to stop the server. In GitHub Codespaces, open port `8080` in the **Ports** tab and use its forwarded URL instead of `localhost`.
 
-## Add screenshots and a GIF
+## Screenshots and demo
 
-Create a `screenshots` folder in the repository root and save your output images there. For example:
+### Webpage output
 
-```text
-screenshots/
-├── index-output.png
-└── form-submission.gif
-```
-
-Add these Markdown lines to display the files in this README (adjust the filenames if yours differ):
-
-```markdown
 ![Output of index.html](screenshots/index-output.png)
 
-![Form submission demonstration](screenshots/form-submission.gif)
-```
+### Form submission demo
 
+![Form submission demonstration](screenshots/form-submission.gif)
